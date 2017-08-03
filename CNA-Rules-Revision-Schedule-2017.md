@@ -7,6 +7,7 @@
 | Fix typo in 2.2.9 | 35 | 
 | Use terminology as defined by RFC 2119 (MUST, SHOULD, MAY) | 23 | 
 | Remove "to the greatest level of detail available" from the Appendix B | 48 | 
+
 | Week #2 | Issue Number |
 | ------------- | ------------- |
 | Clarify the nested CNA structure | 49 | 
