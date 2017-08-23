@@ -29,7 +29,7 @@
 | ------------- | ------------- |
 | Add explicit how-to steps for submitting CVE entries to the Primary CNA | 40 |
 | Make JSON the preferred format | 39 |
-| Define how quickly CNAs are expected to submit entries after publishing an advisory | 2238|
+| Define how quickly CNAs are expected to submit entries after publishing an advisory | 38|
 | Require reporting of which reserved CVE IDs have and have not been assigned to a vulnerability | 37 |
 | Notify requester when a CVE ID has been assigned. | 36 |
 
